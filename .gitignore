@@ -1,0 +1,11 @@
+node_modules
+.env*
+!.env.example
+dist
+files
+*.gz
+package-lock.json
+.dist*
+.DS_Store
+**/.DS_Store
+.vscode
